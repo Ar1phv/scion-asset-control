@@ -32,7 +32,7 @@ export function Panel({
   title?: string;
   right?: ReactNode;
   children: ReactNode;
-  className?: string;
+  className?: string | undefined;
   label: string;
 }) {
   return (
