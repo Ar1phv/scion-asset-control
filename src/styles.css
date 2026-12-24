@@ -86,7 +86,7 @@
   color-scheme: dark;
   --radius: 0.375rem;
   /* Near-black and charcoal foundations */
-  --background: oklch(0.142 0.004 255);
+  --background: oklch(0.125 0.004 160);
   --surface: oklch(0.176 0.005 255);
   --surface-2: oklch(0.212 0.006 255);
   --hairline: oklch(1 0 0 / 8%);
@@ -98,8 +98,8 @@
   --popover: var(--surface-2);
   --popover-foreground: var(--foreground);
   /* One restrained electric accent */
-  --primary: oklch(0.9 0.19 124);
-  --primary-foreground: oklch(0.17 0.03 124);
+  --primary: oklch(0.82 0.17 152);
+  --primary-foreground: oklch(0.16 0.03 152);
   --secondary: var(--surface-2);
   --secondary-foreground: var(--foreground);
   --muted: var(--surface-2);
@@ -112,7 +112,7 @@
   --hold: oklch(0.83 0.12 80);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.9 0.19 124);
+  --ring: oklch(0.82 0.17 152);
   --chart-1: var(--primary);
   --chart-2: var(--hold);
   --chart-3: oklch(0.71 0.01 255);
@@ -126,6 +126,15 @@
   --sidebar-accent-foreground: var(--foreground);
   --sidebar-border: var(--border);
   --sidebar-ring: var(--ring);
+}
+
+@keyframes scan {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(420%);
+  }
 }
 
 @keyframes rise {
@@ -222,4 +231,11 @@
   &::-webkit-scrollbar {
     display: none;
   }
+}
+
+/* Sweep that passes over the analysis panel */
+@utility scan-line {
+  background: linear-gradient(to bottom, transparent, color-mix(in oklab, var(--primary) 16%, transparent));
+  border-bottom: 1px solid color-mix(in oklab, var(--primary) 55%, transparent);
+  animation: scan 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }

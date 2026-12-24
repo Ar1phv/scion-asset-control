@@ -8,6 +8,13 @@
       "when": 1797593358186,
       "tag": "0000_create_enterprise_enquiries",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798113355591,
+      "tag": "0001_create_waitlist_signups",
+      "breakpoints": true
     }
   ]
 }

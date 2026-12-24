@@ -83,20 +83,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Scion — Non-custodial digital asset wallet" },
+      { title: "Scion — The undo button of crypto" },
       {
         name: "description",
         content:
-          "Scion Wallet is a non-custodial, multi-chain digital asset wallet for Chrome. Your assets. Your control. One wallet.",
+          "Crypto transactions are irreversible. Costly mistakes shouldn't have to be. Scion is building wallet security that screens transactions before they are signed.",
       },
       { name: "author", content: "Scion Wallet" },
       { name: "theme-color", content: "#141517" },
       { property: "og:site_name", content: "Scion" },
-      { property: "og:title", content: "Scion — Non-custodial digital asset wallet" },
+      { property: "og:title", content: "Scion — The undo button of crypto" },
       {
         property: "og:description",
         content:
-          "Scion Wallet is a non-custodial, multi-chain digital asset wallet for Chrome. Your assets. Your control. One wallet.",
+          "Crypto transactions are irreversible. Costly mistakes shouldn't have to be. Scion is building wallet security that screens transactions before they are signed.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

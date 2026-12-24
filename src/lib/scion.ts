@@ -8,6 +8,7 @@ export const LINKS = {
   chromeStore:
     "https://chromewebstore.google.com/detail/scion-wallet-beta-version/fnfeghdngidnjkejnggfalnaaiojjmem",
   linkedin: "https://www.linkedin.com/company/scion00/",
+  x: "https://x.com/ScionWallet",
   supportEmail: "support@scion.digital",
 } as const;
 
@@ -112,7 +113,10 @@ export const SHIELD_CAPABILITIES = [
   "Blocking of confirmed critical threats",
 ] as const;
 
-export type Faq = { q: string; a: string };
+export type Faq = { q: string; a: string; tbc?: boolean };
+
+/** Transaction screening (Fraud Control / Security Shield) release state. */
+export const SCREENING_STATUS: Status = "development";
 
 export const CORE_FAQ: Faq[] = [
   {
@@ -193,5 +197,44 @@ export const MORE_FAQ: Faq[] = [
   {
     q: "What happens if I uninstall the extension?",
     a: "All locally stored wallet data, including the encrypted vault, is permanently deleted from your device. Scion keeps no backup. Always back up your seed phrase before uninstalling.",
+  },
+];
+
+export const HOME_FAQ: Faq[] = [
+  {
+    q: "What is Scion?",
+    a: "Scion is building security infrastructure for crypto wallets: a layer that screens a transaction before you approve it. Today Scion offers a non-custodial, multi-chain wallet as a Chrome extension, currently in beta. Transaction screening is in development and will reach waitlist members first.",
+  },
+  {
+    q: "How does Scion protect my wallet?",
+    a: "Available today in the Scion Wallet extension: keys that stay encrypted on your device, emailed one-time codes, and a Normal Transfer mode that holds funds in a smart contract for 24 hours so you can cancel before release. In development: screening of outgoing transactions, threat detection and risk warnings. No wallet can guarantee protection against every scam, exploit or loss.",
+  },
+  {
+    q: "Can Scion reverse a blockchain transaction?",
+    a: "No. Once a transaction is confirmed on a blockchain it is final, and neither Scion nor anyone else can reverse it. The undo button is about prevention: catching a dangerous transaction before it is signed. Separately, a Normal Transfer in the Scion Wallet can be cancelled during its 24-hour hold, because the funds have not yet been released to the recipient.",
+  },
+  {
+    q: "Does Scion screen transactions before execution?",
+    a: "That is what Scion is building. Screening before execution is in development and is not available in the product today. Join the waitlist to be told when early access opens.",
+  },
+  {
+    q: "What is Security Shield?",
+    a: "Security Shield is Scion's planned advanced protection offering, intended to add deeper transaction analysis on top of essential protection. Its exact features, pricing and release date have not been published.",
+    tbc: true,
+  },
+  {
+    q: "Is essential protection free?",
+    a: "Essential protection is intended to remain free. What it will include at launch has not been finalised.",
+    tbc: true,
+  },
+  {
+    q: "Which networks will Scion support?",
+    a: "The Scion Wallet currently supports Ethereum, Polygon, BNB Smart Chain, Avalanche and Tron. Which networks transaction screening will cover at launch has not been announced.",
+    tbc: true,
+  },
+  {
+    q: "How do I get early access?",
+    a: "Join the waitlist with your email address. A wallet address is optional. Waitlist members will be contacted by email when early access opens. A date has not been set.",
+    tbc: true,
   },
 ];

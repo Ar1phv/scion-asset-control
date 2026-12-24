@@ -16,8 +16,8 @@ export function Footer() {
               <Logo />
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              Your assets. Your control. One wallet. A non-custodial digital asset wallet for
-              Chrome, currently in beta.
+              The undo button of crypto. Security infrastructure for wallets, built to stop
+              dangerous transactions before they are signed.
             </p>
           </div>
 
@@ -25,7 +25,8 @@ export function Footer() {
             <div>
               <h2 className="label-mono text-ink-dim">Platform</h2>
               <ul className="mt-5 space-y-3">
-                <li><Link to="/product" className={linkCls}>Product</Link></li>
+                <li><Link to="/" hash="how-it-works" className={linkCls}>How it works</Link></li>
+                <li><Link to="/product" className={linkCls}>Wallet</Link></li>
                 <li><Link to="/security" className={linkCls}>Security</Link></li>
                 <li><Link to="/networks" className={linkCls}>Networks</Link></li>
                 <li><Link to="/enterprise" className={linkCls}>Enterprise</Link></li>
@@ -49,6 +50,12 @@ export function Footer() {
             <div>
               <h2 className="label-mono text-ink-dim">Connect</h2>
               <ul className="mt-5 space-y-3">
+                <li>
+                  <a href={LINKS.x} target="_blank" rel="noopener noreferrer" className={`${linkCls} inline-flex items-center gap-1`}>
+                    X <ArrowUpRight className="size-3.5" aria-hidden="true" />
+                    <span className="sr-only">(opens in a new tab)</span>
+                  </a>
+                </li>
                 <li>
                   <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer" className={`${linkCls} inline-flex items-center gap-1`}>
                     LinkedIn <ArrowUpRight className="size-3.5" aria-hidden="true" />
@@ -74,7 +81,8 @@ export function Footer() {
         <div className="mt-16 flex flex-col gap-4 border-t border-hairline pt-8 text-xs leading-relaxed text-ink-dim sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} Scion Wallet. All rights reserved.</p>
           <p className="max-w-xl sm:text-right">
-            Scion Wallet is beta software. Blockchain transactions are irreversible once confirmed.
+            Scion Wallet is beta software. Transaction screening is in development. Blockchain
+            transactions are irreversible once confirmed.
             Nothing on this site is financial advice.
           </p>
         </div>

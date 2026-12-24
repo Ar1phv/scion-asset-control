@@ -3,11 +3,11 @@ import { Link, useLocation } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 
 import { Logo } from "./Logo";
-import { GetScionButton } from "./primitives";
+import { WaitlistButton } from "./primitives";
 import { cn } from "@/lib/utils";
 
 export const NAV = [
-  { to: "/product", label: "Product" },
+  { to: "/product", label: "Wallet" },
   { to: "/security", label: "Security" },
   { to: "/networks", label: "Networks" },
   { to: "/enterprise", label: "Enterprise" },
@@ -77,7 +77,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <GetScionButton size="default" className="hidden sm:inline-flex" />
+          <WaitlistButton size="default" className="hidden sm:inline-flex" />
           <button
             type="button"
             className="inline-flex size-10 items-center justify-center rounded-md border border-hairline text-foreground lg:hidden"
@@ -112,8 +112,8 @@ export function Header() {
               ))}
             </ul>
             <div className="mt-auto pt-8">
-              <GetScionButton className="w-full" />
-              <p className="label-mono mt-4 text-center text-ink-dim">Chrome extension · Beta</p>
+              <WaitlistButton className="w-full" />
+              <p className="label-mono mt-4 text-center text-ink-dim">Early access · Screening in development</p>
             </div>
           </nav>
         </div>

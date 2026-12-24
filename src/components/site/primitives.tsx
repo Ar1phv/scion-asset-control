@@ -100,6 +100,23 @@ export function GetScionButton({
   );
 }
 
+export function WaitlistButton({
+  size = "lg",
+  className,
+}: {
+  size?: "default" | "sm" | "lg";
+  className?: string;
+}) {
+  return (
+    <Button asChild size={size} className={className}>
+      <Link to="/" hash="waitlist">
+        Join the Waitlist
+        <ArrowRight aria-hidden="true" />
+      </Link>
+    </Button>
+  );
+}
+
 type To = NonNullable<LinkProps["to"]>;
 
 export function SecondaryLink({
@@ -187,8 +204,8 @@ export function PageHero({
 }
 
 export function FinalCta({
-  title = "Take control of your digital assets.",
-  body = "Install the Scion Wallet extension for Chrome. Your keys are created and kept on your device from the first minute.",
+  title = "Make your next transaction with confidence.",
+  body = "Join the waitlist for early access to Scion's transaction screening. The Scion Wallet extension for Chrome is available today, in beta.",
   secondary,
 }: {
   title?: string;
@@ -209,8 +226,8 @@ export function FinalCta({
               {body}
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
-              <GetScionButton />
-              {secondary ?? <SecondaryLink to="/about">Learn about Scion</SecondaryLink>}
+              <WaitlistButton />
+              {secondary ?? <SecondaryLink to="/product">See the wallet</SecondaryLink>}
             </div>
             <AccessNote className="mt-7" />
           </div>
